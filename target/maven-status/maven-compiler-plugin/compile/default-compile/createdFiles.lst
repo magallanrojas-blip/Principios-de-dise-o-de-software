@@ -1,0 +1,9 @@
+com\epiis\app\singleresponsability\Student.class
+com\epiis\app\OpenClosed\EmployeePartTime.class
+com\epiis\app\OpenClosed\Employee.class
+com\epiis\app\OpenClosed\EmployeeFullTime.class
+com\epiis\app\OpenClosed\Main.class
+com\epiis\app\singleresponsability\Main.class
+com\epiis\app\singleresponsability\StudentCsvExporter.class
+com\epiis\app\singleresponsability\FakeStorage.class
+com\epiis\app\singleresponsability\StudentRepository.class
